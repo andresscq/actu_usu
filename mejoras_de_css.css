@@ -1,0 +1,28 @@
+.post-card,
+.usuario-card {
+  padding: 15px;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  margin-bottom: 15px;
+}
+
+.posts-grid,
+.usuarios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+select {
+  padding: 8px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.info-usuario-post {
+  margin-top: 30px;
+  padding: 15px;
+  background: #f7f7f7;
+  border-radius: 10px;
+}
